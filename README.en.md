@@ -6,6 +6,7 @@
 
 # AI Dispatch Desk
 
+
 **Turn a group of AIs into your team.**
 
 AI Dispatch Desk is an "integrator of workbenches": it brings large models from different providers into one space, where you dispatch tasks to them, set the rules, check the ledger, and review summaries — just like leading a team. You only say what result you want; dispatching, coordination, relaying, and acceptance are all handled by the desk.
@@ -16,36 +17,67 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.1 (Windows desktop), under active development and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.2 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
-- Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build. The first official release, v1.2, is in preparation; online updates will go live with v1.2 from this repository
-- Still in development: web-login connections, true embedded CLI execution, browser/desktop control, voice input, and real skill invocation (scheduled for 1.2); the neural-network visualization on the Visual page is being rebuilt
-- Known issues remain and are being fixed batch by batch; see this page and the upcoming Release notes for the current state
+- Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 8-piece tool layer is connected (see the feature list)
+- Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
+- Online updates are live: the update source is preset to `manifest.json` at this repository's root, so checking for updates works out of the box
+- Known issues remain and are being fixed batch by batch; see this page and the Release notes for the current state
 - A macOS build (same front end, packaged with Electron) is planned but not yet released
 
 ## Download
 
-- **Desktop (full features)**: the first official release, v1.2, is in preparation; once ready, the Windows installer will be published under [Releases](../../releases). No registration, no activation, no cloud — enter your own provider keys and start dispatching
+- **Desktop (full features)**: v1.2 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.2-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
-## Implemented in 1.1
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/main.png" alt="Main window" width="860">
+</p>
+Main window: space, members, task card and dispatch in one view (default face B, "Editorial Minimal").
+
+<p align="center">
+  <img src="docs/screenshots/arena.png" alt="Same-task arena" width="860">
+</p>
+Same-task arena: two members answer the same task, vote on each other; a tie is decided by your pick and the result card lands immediately.
+
+<p align="center">
+  <img src="docs/screenshots/leaderboard.png" alt="Leaderboards" width="860">
+</p>
+Leaderboards and trend chart: multiple boards, every figure carries a source and a date; the trend line accumulates from daily snapshots — no fabricated lines.
+
+<p align="center">
+  <img src="docs/screenshots/visual.png" alt="Visual page" width="860">
+</p>
+Visual page: the visual neural network — members on duty and task flow in real time, with auditable counters.
+
+<p align="center">
+  <img src="docs/screenshots/settings.png" alt="Settings" width="860">
+</p>
+Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
+
+## Implemented in 1.2
 
 - **Spaces and members**: multiple fully independent spaces; members and admins are configured per space; members carry an account name, a role, and a live activity status
-- **Three dispatch modes**: parallel, relay, and same-task arena; tasks show progress, failure retry, and abort; a task counts as done only when a real answer lands on screen and passes acceptance
+- **Three dispatch modes**: parallel, relay, and same-task arena; tasks show progress, failure retry, and abort; a task counts as done only when a real answer lands on screen and passes acceptance; arena voting accepts structured ballots only, and ties show their deciding basis
 - **Coordination rules**: assignment + confirmation, win-rate first, discussion circuit breaker, claim lock, and the admin's call is final; rules can be toggled and new ones added
 - **Automatic quota failover**: when a member hits a quota limit or rate limit mid-task, the work is automatically handed to the next member in the fallback chain, carrying the original task and the part already completed
 - **Ledger and logs**: every call is priced from real usage and booked; call logs and member performance records are available for review
 - **Memory and rules**: a shared memory layer synced to all members; a rules overview, plus the desk's baseline rules (report failures honestly, sensitive actions need approval first, data stays local only)
-- **Information** (the top-bar search overlay): model leaderboards (multiple boards + trend chart), vendor news, official offers, and skill suggestions — all data carries a source and a date, nothing is fabricated
-- **Live information ticker**: a scrolling band in the subtitle bar with a template of your choice (watchlist stocks / live news / off)
-- **Visual page**: a member star map and live data (the neural-network visualization is being rebuilt)
-- **Supporting features**: a to-do center, a suggestion box, a right-side preview pane, cloud PC recommendations
+- **Tool layer**: true embedded CLI execution, browser control over CDP (dangerous clicks always need approval first), screen understanding, real skill invocation, and a fetch fallback (a public reading channel while Scrapling is not in place); web-login connections (Qwen first) and Windows desktop control are connected, pending real-machine re-verification; voice input transcribes locally, with its environment installed on this machine at first use
+- **Two faces**: A "Deep Material" and B "Editorial Minimal" can be switched in Settings (B is the default); the top bar stays unchanged under every face
+- **Information** (the top-bar search overlay): model leaderboards (multiple boards + trend chart), vendor news, official offers, and skill suggestions — all data carries a source and a date, nothing is fabricated; categories are subscribed by your own choice, and unselected ones are never fetched
+- **Live information ticker**: a scrolling band in the subtitle bar, driven by a single "information of your choice" selection, scrolling seamlessly
+- **Visual page**: the visual neural network and member star map, with directed, stateful flow lines (a WebGPU rebuild is scheduled for a later version)
+- **Supporting features**: a to-do center, a suggestion box (submissions go straight to this repository's Issues), a right-side preview pane, cloud PC recommendations
 - **First-run wizard**: connect your first model → connectivity check → first-run recommendations → choose members and an admin → create your first space → done
-- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source will be `manifest.json` at this repository's root, going live with the v1.2 release
+- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source is preset to this repository's `manifest.json` and went live with v1.2
 
 ## Technical notes
 
 - The front end is a single HTML file (all CSS and JavaScript inline, zero dependencies, zero build); the desktop edition packages the same front end with Electron, and the back end runs only on your machine
+- The interface is bilingual (Chinese / English); information sources are routed by default language (domestic sources for Chinese, GDELT and official publisher feeds for English)
 - Dark interface; the design language is "Whispering Radiance": light follows the mouse, selection is shown by brightening alone, no frames and no color blocks
 - Connections are "embedded": the desk acts as a host that launches each provider's official CLI or web version under your own account; the platform does not relay traffic and does not store keys in the cloud
 
