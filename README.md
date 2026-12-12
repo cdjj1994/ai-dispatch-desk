@@ -16,7 +16,7 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 
 ## 当前状态（请先读）
 
-**当前版本 1.2（Windows 桌面版），已正式发布，持续迭代中。** 如实说明边界：
+**当前版本 1.3（Windows 桌面版），已正式发布，持续迭代中。** 如实说明边界：
 
 - 已经真实打通：填自己的 Key 接入模型 → 私聊 / 群聊 → 三种派单 → 账本逐条记账，整条链已在桌面版跑通；工具层 8 项已接入（见功能列表）
 - 如实标注：千问网页登录、Windows 桌面操控**已接入、待真机复验**；语音输入的转写环境在首次使用时于本机安装；Claude 网页登录仅支持手动聊天、不派单
@@ -26,7 +26,7 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 
 ## 下载与打开
 
-- **桌面版（完整功能）**：v1.2 已在 [Releases](../../releases) 发布，附件 `AI-Dispatch-Desk-1.2-win-x64.exe`（portable 免安装）。免注册、免激活、免上云，填入你自己在各家大模型的 Key 即可开始派单。校验值见 Release 说明
+- **桌面版（完整功能）**：v1.3 已在 [Releases](../../releases) 发布，附件 `AI-Dispatch-Desk-1.3-win-x64.exe`（portable 免安装）。免注册、免激活、免上云，填入你自己在各家大模型的 Key 即可开始派单。校验值见 Release 说明
 - **网页版（仅界面）**：本仓库的 [`index.html`](index.html) 是同一份单文件前端，可用浏览器直接打开查看界面；真实调用需要桌面版（前端要连本机后端）
 
 ## 界面一览
@@ -56,7 +56,7 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 </p>
 设置页：界面双脸可切换（深邃材质 / 编辑极简），成员接口、默认语言、声音都在这里管。
 
-## 已实现的功能（1.2）
+## 已实现的功能（1.3）
 
 - **空间与成员**：多个空间各自独立，成员、管理员按空间配置；成员带账号名、职责、实时活量状态
 - **三种派单方式**：并行、接力、同题竞技；任务带进度、失败重试与中止，完成以真答案落屏并通过验收为准；竞技计票只认结构化选票，平局亮裁定依据
@@ -71,7 +71,7 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 - **视觉页**：可视化神经网络与成员星图，流转带方向带状态（WebGPU 重做排在后续版本）
 - **辅助功能**：待办中心、建议箱（提交直达本仓库 Issues）、右侧预览滑窗、云电脑推荐
 - **首次启动向导**：接入第一个模型 → 连通检测 → 首次启动推荐 → 选成员与管理员 → 建第一个空间 → 完成
-- **在线更新**：小更新只下变化文件、校验后替换、可回滚；大版本下整包。发布源预置为本仓库 `manifest.json`，已随 v1.2 上线
+- **在线更新**：小更新只下变化文件、校验后替换、可回滚；大版本下整包。发布源预置为本仓库 `manifest.json`，已随 v1.3 上线
 
 ## 技术说明
 
@@ -107,7 +107,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.2 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.3 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 8-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
@@ -117,7 +117,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.2 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.2-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.3 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.3-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -147,7 +147,7 @@ Visual page: the visual neural network — members on duty and task flow in real
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
 
-## Implemented in 1.2
+## Implemented in 1.3
 
 - **Spaces and members**: multiple fully independent spaces; members and admins are configured per space; members carry an account name, a role, and a live activity status
 - **Three dispatch modes**: parallel, relay, and same-task arena; tasks show progress, failure retry, and abort; a task counts as done only when a real answer lands on screen and passes acceptance; arena voting accepts structured ballots only, and ties show their deciding basis
@@ -162,7 +162,7 @@ Settings: two switchable faces (Deep Material / Editorial Minimal), member conne
 - **Visual page**: the visual neural network and member star map, with directed, stateful flow lines (a WebGPU rebuild is scheduled for a later version)
 - **Supporting features**: a to-do center, a suggestion box (submissions go straight to this repository's Issues), a right-side preview pane, cloud PC recommendations
 - **First-run wizard**: connect your first model → connectivity check → first-run recommendations → choose members and an admin → create your first space → done
-- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source is preset to this repository's `manifest.json` and went live with v1.2
+- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source is preset to this repository's `manifest.json` and went live with v1.3
 
 ## Technical notes
 
