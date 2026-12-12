@@ -17,7 +17,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.3 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.4 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 8-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
@@ -27,7 +27,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.3 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.3-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.4 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.4-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -57,7 +57,20 @@ Visual page: the visual neural network — members on duty and task flow in real
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
 
-## Implemented in 1.3
+## What's new in 1.4 (in plain words)
+
+New — the visual-page neural network is live (member flow visible in real time, real data); quoted replies that actually carry the quoted content; one key brings all of a provider's models, switchable anytime in the panel; the left column can be widened, narrowed, or collapsed; automations use a full-width layout, and the editor box can be dragged taller and remembers its height.
+
+Fixed — streaming replies follow the scroll and no longer yank you back to the bottom; chat text can be selected and link addresses copied; after switching models, the ledger books the model actually used; incomplete arena results are labelled as such instead of being shown as fake-completed; editor height restore is capped; a missing error code was registered (prompts carry a plain-language explanation and a next step).
+
+Known issues, stated honestly —
+1. The Qwen member cannot connect for now: its key is rejected by the provider (not a bug in this app); a valid key restores it. Until then, two Qwen-related scenarios (model sub-items, two-member arena cross-review) are not fully verified
+2. English mode still has a few Chinese/English leftovers in a handful of overlays such as the member-channel menu, and a few English strings are not fully idiomatic; scheduled for 1.5, Chinese mode unaffected
+3. An interrupted arena run leaves one record marked "interrupted"; results and the ledger are unaffected
+4. One subtitle on the Settings "Reminders" card is leftover old copy; scheduled for the 1.5 copy pass
+5. Visual-page frame rate and long-run smoothness should be judged on a real machine (a headless environment cannot measure frame rates)
+
+## Implemented in 1.4
 
 - **Spaces and members**: multiple fully independent spaces; members and admins are configured per space; members carry an account name, a role, and a live activity status
 - **Three dispatch modes**: parallel, relay, and same-task arena; tasks show progress, failure retry, and abort; a task counts as done only when a real answer lands on screen and passes acceptance; arena voting accepts structured ballots only, and ties show their deciding basis
@@ -69,10 +82,10 @@ Settings: two switchable faces (Deep Material / Editorial Minimal), member conne
 - **Two faces**: A "Deep Material" and B "Editorial Minimal" can be switched in Settings (B is the default); the top bar stays unchanged under every face
 - **Information** (the top-bar search overlay): model leaderboards (multiple boards + trend chart), vendor news, official offers, and skill suggestions — all data carries a source and a date, nothing is fabricated; categories are subscribed by your own choice, and unselected ones are never fetched
 - **Live information ticker**: a scrolling band in the subtitle bar, driven by a single "information of your choice" selection, scrolling seamlessly
-- **Visual page**: the visual neural network and member star map, with directed, stateful flow lines (a WebGPU rebuild is scheduled for a later version)
+- **Visual page**: the visual neural network, live in 1.4 (member flow visible in real time, real data) and the member star map, with directed, stateful flow lines
 - **Supporting features**: a to-do center, a suggestion box (submissions go straight to this repository's Issues), a right-side preview pane, cloud PC recommendations
 - **First-run wizard**: connect your first model → connectivity check → first-run recommendations → choose members and an admin → create your first space → done
-- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source is preset to this repository's `manifest.json` and went live with v1.3
+- **Online updates**: small updates download only changed files, verify, replace, and can roll back; major versions download the full package. The update source is preset to this repository's `manifest.json` (live since v1.3, continued in 1.4)
 
 ## Technical notes
 
