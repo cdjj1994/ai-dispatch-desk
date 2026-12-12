@@ -1,6 +1,6 @@
 [中文](README.md) · [English](README.en.md)
 
-⚠ Questa traduzione riflette in parte una versione precedente. Stato attuale: v1.2, in sviluppo attivo — vedi il README in cinese semplificato.
+⚠ Questa traduzione riflette in parte una versione precedente. Stato attuale: v1.3, in sviluppo attivo — vedi il README in cinese semplificato.
 
 
 <p align="center">
