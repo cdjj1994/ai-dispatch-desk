@@ -17,7 +17,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.6.1 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.6.2 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 16-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
@@ -27,7 +27,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.6.1 is published under [Releases](../../releases) as `Aiddt.1.6.1.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.6.2 is published under [Releases](../../releases) as `AIddt-Win-1.6.2.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -56,6 +56,16 @@ Visual page: the visual neural network — members on duty and task flow in real
   <img src="docs/screenshots/settings.png" alt="Settings" width="860">
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
+
+## What's new in 1.6.2 (in plain words)
+
+New — The connect wizard now lets you pick a default model (choose one from a dropdown to start with; every model is still attached and you can switch any time); to-dos and automation now share one "Affairs" panel (inside each conversation: what needs your decision and that conversation's automatic rules in one place); if a connector is missing from the directory you can register your wish right from the empty search result (we build in order of demand); checking for updates is now a two-way choice (domestic mirror / direct GitHub, mirror by default — if one path fails it switches to the other and tells you which one was used).
+
+Fixed — Page switches, chat switches and in-page segment switches all slide sideways now (the old view slides out, the new one slides in, no more hard jumps); dialogs grow and shrink with a four-side zoom (width and height change together around the center, no sudden height pops); an empty reply from a member no longer counts as done (dispatch hands the task to the next member, DMs honestly ask you to resend, the ledger records what really happened); heatmap filter switching no longer stutters, dragging too far springs back on release, and cell text no longer spills out of its box; the faint rectangular frame inside the input box is gone (one clean round capsule, no box inside a box); popups no longer race ahead of the splash animation (after it settles, the wizard comes first and What's New second, one at a time); until you connect your first model the wizard appears on every launch, and never again once one is connected; the starfield and ticker in the top bar no longer freeze while search or to-do panels are open; the ledger moved into the Log (charges, API calls and activity in one time stream with four filters, the monthly summary is still there as an alternate view); the custom-topic box in subscriptions truly sits at the very top of the panel now (finishing the half-done move from 1.6.1); Settings' "Member Interface" is renamed "Member Access" and split by the four real paths — web login, API Key, CLI and proxy; task orders, environment packs and the review surface were blocked by the shell whitelist in the installed app and could not be opened — fixed.
+
+Removed — The Visual page's view switcher and the "List" view (each space now always shows its own built-in view: the heatmap for the Invest space, the neural network for the rest).
+
+Known issues — The neural-network line brightness still awaits final calibration on real hardware; on some devices it may look slightly bright or dim, and later versions will keep tuning it; the 8 OAuth connectors are being registered by the product side one by one and light up as each is done; there is still no code-signing certificate, so Windows may show one security prompt on first run.
 
 ## What's new in 1.6.1 (in plain words)
 
