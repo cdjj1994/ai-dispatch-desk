@@ -17,7 +17,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.6 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.6.1 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 16-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
@@ -27,7 +27,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.6 is published under [Releases](../../releases) as `Aiddt.1.6.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.6.1 is published under [Releases](../../releases) as `Aiddt.1.6.1.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -56,6 +56,14 @@ Visual page: the visual neural network — members on duty and task flow in real
   <img src="docs/screenshots/settings.png" alt="Settings" width="860">
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
+
+## What's new in 1.6.1 (in plain words)
+
+New — The market heatmap moved into the Invest space's Visual page (full-size by default; neural network, list and heatmap views switch in one place); a three-step font-size setting (Standard / Larger / Large, applied app-wide and remembered, icons unchanged); space templates now state which visual they ship with, and space icons are assigned from the template automatically; the custom topic/keyword box in info subscriptions moved to the top of the panel.
+
+Fixed — The Visual page's flowing lines stuttered (rendering cost cut drastically with pixel-identical output, verified frame by frame); heatmap data is now fetched by the app itself (no external project or credentials — if the machine is online there is data; offline it falls back to the last snapshot and says so; industry sync and the vendor seed moved in-package too); a dual-process temp-file collision that could kill the data poller, caught by the clean-environment first-open gate; Settings title bars overlapping text and pages with inconsistent widths (all top-level pages now full-width); the info band could not be re-opened after closing (the menu now lists every category, one click re-subscribes and selects); connectors not appearing under "Added" after saving a key (they now list immediately, honestly marked as awaiting authorization); the first-run wizard racing ahead of the splash animation; the Ledger's five tabs merged into three (Ledger, Log, Budget); the preset "Invest" space could permanently vanish if the app was closed within a second of first launch.
+
+Removed — The space quick-switch button next to the input box (switching lives in the top bar only; drafts are kept); the "View screen" button next to the input box (just say "look at my screen" — with no vision-capable member connected it warns first instead of capturing in vain); the connector app-credential form in Settings (interfaces and app keys are configured by the product side and ship with the app — you only connect and authorize; anything not configured yet is honestly marked "Not open yet"); the automation section in the To-Do Center (automation now lives inside each group chat and member DM, each with its own rules; existing rules migrate to their conversation automatically).
 
 ## What's new in 1.6 (in plain words)
 
