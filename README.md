@@ -16,9 +16,9 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 
 ## 当前状态（请先读）
 
-**当前版本 1.4（Windows 桌面版），已正式发布，持续迭代中。** 如实说明边界：
+**当前版本 1.5（Windows 桌面版），已正式发布，持续迭代中。** 如实说明边界：
 
-- 已经真实打通：填自己的 Key 接入模型 → 私聊 / 群聊 → 三种派单 → 账本逐条记账，整条链已在桌面版跑通；工具层 8 项已接入（见功能列表）
+- 已经真实打通：填自己的 Key 接入模型 → 私聊 / 群聊 → 三种派单 → 账本逐条记账，整条链已在桌面版跑通；工具层 16 项已接入（见功能列表）
 - 如实标注：千问网页登录、Windows 桌面操控**已接入、待真机复验**；语音输入的转写环境在首次使用时于本机安装；Claude 网页登录仅支持手动聊天、不派单
 - 在线更新已上线：发布源预置为本仓库根目录的 `manifest.json`，装好即可查更新
 - 已知问题仍在逐批修复；本仓库随版本持续更新，问题与进度以本页与 Release 说明为准
@@ -26,7 +26,7 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 
 ## 下载与打开
 
-- **桌面版（完整功能）**：v1.4 已在 [Releases](../../releases) 发布，附件 `AI-Dispatch-Desk-1.4-win-x64.exe`（portable 免安装）。免注册、免激活、免上云，填入你自己在各家大模型的 Key 即可开始派单。校验值见 Release 说明
+- **桌面版（完整功能）**：v1.5 已在 [Releases](../../releases) 发布，附件 `AI-Dispatch-Desk-1.5-win-x64.exe`（portable 免安装）。免注册、免激活、免上云，填入你自己在各家大模型的 Key 即可开始派单。校验值见 Release 说明
 - **网页版（仅界面）**：本仓库的 [`index.html`](index.html) 是同一份单文件前端，可用浏览器直接打开查看界面；真实调用需要桌面版（前端要连本机后端）
 
 ## 界面一览
@@ -56,6 +56,21 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 </p>
 设置页：界面双脸可切换（深邃材质 / 编辑极简），成员接口、默认语言、声音都在这里管。
 
+## 1.5 更新日志（人话版）
+
+多了什么——附件全类型（图片、文档、表格、PPT、视频和各种文件都能发，带大小上限与超限拦截）；成员工具集真接通（看屏幕等 16 个工具，成员干活时能真调用）；连接器按需添加（12 个外部服务，连接前逐项写明要什么权限）；建议箱台内直提（不用跳网页）；新开屏（5 秒、全程可跳过）；开机自启接真；成员卡新增「删除成员」，接管面板可直接重填 Key。
+
+修了什么——视觉页卡顿专项修（画法换省力做法、画面逐像素不变、开销降下来，降级时不再冻住流动的线）；健康自检与成员卡同步打通（成员卡改了 Key，自检测的就是新 Key，并注明测的是哪一把）；成员回复加身份色背景、回复语言跟随用户；署名只显示当前型号一个名字；在岗计数改真状态；删成员没反应、云电脑面板按钮失效等一并根治；英文模式中英残留清零，一句译反的产品承诺已改正。
+
+减了什么——判定依据面板、音量设置、星空开关、动效强度设置、提醒试听按钮撤除；设置页重排为单列＋胶囊分段；重复的「导出配置 JSON」按钮下线，导出只走一条路。
+
+已知问题（如实列）——
+1. 千问自检事故的最终归因待真机定死：成员卡与自检之间的同步结构问题已查明并在本版修复，那一次到底是「同步没送达」还是「粘贴的 Key 本身不对」，要在真机上按定位步骤走一遍才能最终定死
+2. 8 个连接器（Gmail、Google 日历、Drive、Docs、Outlook 日历、Notion、Slack、GitLab）还差用开发者账号注册应用这一步，办齐前点连接会如实提示暂不可用；GitHub 现在就能连
+3. 视觉页帧率与长跑待真机终判（无头环境测不了帧率）
+4. 关闭提醒的 Windows 原生往返（选托盘/选退出/记住选择）待真机验
+5. 英文审查后段约 1/3 为机械扫描补查（审查通道额度中途耗尽），个别英文用词排下一版继续修，中文模式不受影响
+
 ## 1.4 更新日志（人话版）
 
 多了什么——视觉页神经网络上线（成员流转实时可见、真数据）；引用回复（真带被引内容）；一个 Key 带全部型号、面板随时切；左列可拖宽/折叠；自动化通栏排版、编辑框可拖高并记住高度。
@@ -69,9 +84,9 @@ AI调度台是一个「工作台的整合台」：把各家大模型拉进同一
 4. 设置页「提醒」卡副题有一条旧文案残留，已记 1.5 文案批
 5. 神经网络视觉页帧率与长跑请在真机上看流畅度（无头环境测不了帧率）
 
-## 已实现的功能（1.4）
+## 已实现的功能（1.5）
 
-- **空间与成员**：多个空间各自独立，成员、管理员按空间配置；成员带账号名、职责、实时活量状态
+- **空间与成员**：多个空间各自独立，成员、管理员按空间配置；成员带备注、职责、实时活量状态
 - **三种派单方式**：并行、接力、同题竞技；任务带进度、失败重试与中止，完成以真答案落屏并通过验收为准；竞技计票只认结构化选票，平局亮裁定依据
 - **协调规矩**：指派＋确认、胜率优先、讨论熔断、认领锁、管理员裁决为准；规矩可开关、可新增
 - **额度自动切换**：成员执行中撞额度不足或限流时，自动按备选链切给下一位，带上原任务和已完成部分继续
@@ -120,9 +135,9 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.4 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.5 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
-- Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 8-piece tool layer is connected (see the feature list)
+- Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 16-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
 - Online updates are live: the update source is preset to `manifest.json` at this repository's root, so checking for updates works out of the box
 - Known issues remain and are being fixed batch by batch; see this page and the Release notes for the current state
@@ -130,7 +145,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.4 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.4-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.5 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.5-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -160,6 +175,21 @@ Visual page: the visual neural network — members on duty and task flow in real
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
 
+## What's new in 1.5 (in plain words)
+
+New — attachments of every type (images, documents, spreadsheets, slides, videos and other files, with size limits and over-limit blocking before send); the member tool set is truly connected (16 tools including screen viewing, callable by members while they work); connectors added on demand (12 external services, each stating up front what permissions it needs); the suggestion box posts straight from inside the app; a new 5-second splash screen (skippable at any point); launch-on-boot truly wired; member cards gain "delete member", and the takeover panel can re-enter an API key directly.
+
+Fixed — a dedicated fix for visual-page stutter (a cheaper drawing method, pixel-for-pixel identical output, lower cost, and degradation no longer freezes the flowing lines); the health self-check and member cards are now in sync (edit a key on the card and the self-check tests the new key, labelled with which key and when it was saved); member replies carry an identity-colour background and answer in the user's language; names show only the current model's official name; on-duty counts follow real connection state; deleting a member doing nothing and dead buttons on the cloud-PC panel are fixed at the root; English-mode Chinese/English leftovers are cleared, and one mistranslated product promise is corrected.
+
+Removed — the verdict-basis panel, the volume setting, the starfield switch, the motion-strength setting, and the reminder preview button; Settings is rearranged into a single column with capsule segments; the duplicate "Export config JSON" button is gone, leaving one export path.
+
+Known issues, stated honestly —
+1. The final attribution of the Qwen self-check incident awaits a real-machine verdict: the sync-structure root cause between member cards and the self-check back end is identified and fixed in this version, but whether that one incident was "the sync never arrived" or "the pasted key itself was wrong" can only be settled by walking the pinpointing steps on a real machine
+2. 8 connectors (Gmail, Google Calendar, Drive, Docs, Outlook Calendar, Notion, Slack, GitLab) still need one last step — registering an app with a developer account and allowlisting the callback — before they can truly connect; until then, clicking connect honestly says "not available yet". GitHub connects today
+3. Visual-page frame rate and long runs await a real-machine verdict (a headless environment cannot measure frame rates)
+4. The close-prompt's native round trip on Windows (choose tray / choose quit / remember the choice) awaits real-machine verification
+5. Roughly the last third of the English review was covered by mechanical scanning (the review channel ran out of quota midway); a few English strings may still be less than idiomatic and are scheduled for the next version — Chinese mode is unaffected
+
 ## What's new in 1.4 (in plain words)
 
 New — the visual-page neural network is live (member flow visible in real time, real data); quoted replies that actually carry the quoted content; one key brings all of a provider's models, switchable anytime in the panel; the left column can be widened, narrowed, or collapsed; automations use a full-width layout, and the editor box can be dragged taller and remembers its height.
@@ -173,9 +203,9 @@ Known issues, stated honestly —
 4. One subtitle on the Settings "Reminders" card is leftover old copy; scheduled for the 1.5 copy pass
 5. Visual-page frame rate and long-run smoothness should be judged on a real machine (a headless environment cannot measure frame rates)
 
-## Implemented in 1.4
+## Implemented in 1.5
 
-- **Spaces and members**: multiple fully independent spaces; members and admins are configured per space; members carry an account name, a role, and a live activity status
+- **Spaces and members**: multiple fully independent spaces; members and admins are configured per space; members carry a note, a role, and a live activity status
 - **Three dispatch modes**: parallel, relay, and same-task arena; tasks show progress, failure retry, and abort; a task counts as done only when a real answer lands on screen and passes acceptance; arena voting accepts structured ballots only, and ties show their deciding basis
 - **Coordination rules**: assignment + confirmation, win-rate first, discussion circuit breaker, claim lock, and the admin's call is final; rules can be toggled and new ones added
 - **Automatic quota failover**: when a member hits a quota limit or rate limit mid-task, the work is automatically handed to the next member in the fallback chain, carrying the original task and the part already completed
