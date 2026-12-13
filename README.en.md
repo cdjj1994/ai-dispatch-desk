@@ -17,7 +17,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.5 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.6 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 16-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
@@ -27,7 +27,7 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Download
 
-- **Desktop (full features)**: v1.5 is published under [Releases](../../releases) as `AI-Dispatch-Desk-1.5-win-x64.exe` (portable, no install). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.6 is published under [Releases](../../releases) as `Aiddt.1.6.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -56,6 +56,14 @@ Visual page: the visual neural network — members on duty and task flow in real
   <img src="docs/screenshots/settings.png" alt="Settings" width="860">
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
+
+## What's new in 1.6 (in plain words)
+
+New — Space quick-switch in the input bar (switch spaces without leaving the chat; drafts stay per-space); a Codex-style review surface (three panes: files, line-level diff, status timeline, ask while you read); environment pack & go (plain pack without keys, full pack with credentials under a passphrase; preview the manifest before import, one-click rollback); rearrangeable navigation (drag tabs to reorder, order persists); a To-Do Center (pending decisions in one place, snooze supported, items return on due); automation rules moved into the To-Do Center (the standalone page is gone); members can hold multiple access paths with per-path switching, proxy access joins the recommendations (badged, only lights up after a real check), one-time code access for Dashscope; OAuth app credentials for 8 connectors can be filled in on the Settings page (encrypted on-device, effective on save); the market heatmap in the Invest space (full-market treemap, 5-second refresh, area flows with price moves, Apple-style wheel zoom, exchange & sector filters, industry data reconciled daily from a whole-table source); one unified font system; and an official installer (from 1.6 only the installer ships, with a setup wizard and uninstall entry).
+
+Fixed — Embedded access is now genuinely gated (only vendors with a real executor can be added, and only after a live check passes); the API path got the same guard (no more "connected" without a check); info-section status is driven by each category's own fetch result (no more fake global "fetching", missing sources say so); the update framework is complete (domestic mirror by default, fallback source rotation, resumable downloads, true percentage progress, a source dropdown with Auto first); the catalog hot-update channel has real data files (staleness is badged); an infinite-recursion bug in the review surface is fixed; Settings boards merged 7 into 4; the cloud-PC feature was removed end-to-end and the suggestion box took its place; about 56 KB of dead code removed.
+
+Known issues — The visual page now runs on a WebGPU engine; final picture and frame-rate verdicts belong to a real GPU machine, and devices without WebGPU (Windows 7/8, pre-2012 GPUs, GPU-less VMs) get an honest "not supported" state on that page only; 86 Beijing-exchange stocks still lack industry labels in the heatmap (about 0.07% of float market cap) and will clear automatically via the daily whole-table sync once that channel recovers; the Agent HUD timeline is deferred to 1.7; the 8 OAuth connectors still need the user to register apps on each provider's console (checklist and in-app fields are ready); the unified data service is scheduled for 1.7; there is still no code-signing certificate, so Windows may show one security prompt on first run.
 
 ## What's new in 1.5 (in plain words)
 
