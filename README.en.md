@@ -17,17 +17,17 @@ AI Dispatch Desk is an "integrator of workbenches": it brings large models from 
 
 ## Current status (please read first)
 
-**Current version: 1.6.2 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
+**Current version: 1.7 (Windows desktop), officially released and updated continuously.** The boundaries, stated plainly:
 
 - Working for real today: bring your own API key → connect a model → private/group chat → three dispatch modes → every call booked in the ledger; the full chain runs end to end in the desktop build, and the 16-piece tool layer is connected (see the feature list)
 - Stated honestly: Qwen web-login and Windows desktop control are **connected, pending real-machine re-verification**; the voice-input transcription environment installs on this machine at first use; Claude web-login supports manual chat only, no dispatch
 - Online updates are live: the update source is preset to `manifest.json` at this repository's root, so checking for updates works out of the box
 - Known issues remain and are being fixed batch by batch; see this page and the Release notes for the current state
-- A macOS build (same front end, packaged with Electron) is planned but not yet released
+- A macOS build: source and build chain are ready; the 1.7 dmg follows once the repository workflow authorization is granted, not yet released
 
 ## Download
 
-- **Desktop (full features)**: v1.6.2 is published under [Releases](../../releases) as `AIddt-Win-1.6.2.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
+- **Desktop (full features)**: v1.7 is published under [Releases](../../releases) as `AIddt-Win-1.7.exe` (installer: choose install folder, language and shortcuts; uninstall entry included). No registration, no activation, no cloud — enter your own provider keys and start dispatching. Checksums are in the Release notes
 - **Web (interface only)**: [`index.html`](index.html) in this repository is the same single-file front end and opens directly in a browser for a look at the interface; real model calls require the desktop edition (the front end talks to a local back end)
 
 ## Screenshots
@@ -56,6 +56,16 @@ Visual page: the visual neural network — members on duty and task flow in real
   <img src="docs/screenshots/settings.png" alt="Settings" width="860">
 </p>
 Settings: two switchable faces (Deep Material / Editorial Minimal), member connections, default language and sounds are managed here.
+
+## What's new in 1.7 (in plain words)
+
+Added — Dispatched work now gets a proper task order (what to deliver, permission level, spending cap and inactivity timeout, all written down; the whole process leaves a trace, delivery counts only after reconciliation and review, cancelling really stops, and orders can be merged and handed over); task orders run on three tiers (direct API, command-line tools, protocol/browser members); a flow panel in the top bar shows how chats move and where each order stands on one line, click to jump back; a third preset space, Visual Creation, ships out of the box (video and design benches, pick and fill a template and the admin dispatches automatically, with a still-frame confirmation as the first video order); every space's overview can add and remove features itself (Rules, Connectors, Ledger, Add, Remove in one row, with suggestions for rules and connectors); the stock space is more professional (pre-market prep, opening proposals, risk checks, discipline red lines, the in-group watchlist and closing recaps in the group chat, plus sector-rotation and turnover-heat views with real data, a fixed holdings P&L percentage, a sector-distribution card, and a daily net-value record); data updates itself (vendors grew from 16 to 19 with 31 models, catalogs and connector lists run over live channels and are honestly marked when stale); voice input is tiered (a free local tier transcribes on your machine, cloud tiers are your choice) and browser members can run web errands; update downloads are steadier (full package first tries the China proxy mirror, falls back to US direct, and verifies the file after download).
+
+Fixed — A cancelled order is no longer overturned by a late completion callback (it used to finish anyway and get booked); a quota handover writes exactly one log line and the successor really continues; drafts survive restarts (auto-refilled, and drafts you cleared stay cleared); first-run steps dropped from 11 to 10; the Visual Creation surface losing all its styles and printing code at the top of the page is fixed, with a build-time check added; the diagnostics package no longer reports a hardcoded old version; two overview cards (Library, Archived) that showed only titles are real now, and archived spaces can be restored.
+
+Removed — The overview's single add/remove edit entry, replaced by separate Add and Remove windows (same capabilities); the dead code behind it and 5 dead dictionary entries are gone.
+
+Known issues — The 10 professional stock cards (portfolio score, Sharpe, return attribution, etc.) are laid out, with data arriving in 1.8 (sector distribution is already live); the Gemini leg of the second review awaits channel credentials (the other two legs are done); cloud voice tiers and the browser member await real-machine testing; 8 OAuth connectors are being registered one by one; the Mac build follows once the workflow authorization is granted; there is still no code-signing certificate, so Windows may show a one-time security prompt. Upgrading from 1.6.2 to 1.7 still downloads directly (the old build has no mirror path); upgrades after 1.7 use the mirror.
 
 ## What's new in 1.6.2 (in plain words)
 
