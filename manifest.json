@@ -8,7 +8,7 @@
  "shell_package": {
   "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v2.6.0/AIddt-Win-2.6.0.exe",
   "name": "AIddt-Win-2.6.0.exe",
-  "sha256": "b0f69e957e3a143617215c4e2b754e2e4863af1b196cfcbd99bd0e6985d5917b",
-  "sha512": "DPBIyEGPgcZeuAaCok/5przdSq/n5BrjHmLm/6c+RcY7Y5alIQQAKGmnB0E5d2SPy3S4fLhsMHUMFFW/akhbsA=="
+  "sha256": "296a821461ee3385fd42fdc4f5dc77c53be69ff3723a1986978858d840583b69",
+  "sha512": "dyDW+J3+6RBfAfV/FaInCpKL1/QbgEaq+lPGv1Le76qMqpb0GZSVA3k/0J7cfmzyFJ//c+s9U8w+nBHiK/utIw=="
  }
 }
