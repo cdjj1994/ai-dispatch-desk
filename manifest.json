@@ -1,14 +1,14 @@
 {
  "files": [],
- "notes": "AI调度台 3.0 —— 把 2.9 真机上攒下的 26 条问题一次修完（1 条等拍板未动），重点是把地基焊死、把操作收简单。\n\n修了什么：\n- 托盘唤出后界面点不动、打不了字修了；软件被强关后重启打不开修了（自检自愈，打不开给人话原因）\n- 账本两本账对不上（差 16 条）：启动发现差额自动以主账为准修好，不再每次开机报错\n- 工具层 5 个假成功真 bug 全修（打字没打进去也报成功、打字冲掉剪贴板不恢复等）；成员干完活必须回读验证，真办成了才报完成\n- 派单收简单：删掉输入框下面那排临时选择器，群里一句话/@谁就派；同时派多单只回一条汇总回执\n- 通用聊天跟空间拉齐（对话/视觉/总览三页签＋左栏成员卡）；删掉重复的「信息」入口并入全局搜索；「暂无新消息」改回滚动\n- 工位区人物恢复：六种姿态看状态，整套视觉按 2.7 卡片样子重做\n- 降噪：托盘里不再每分钟误报卡死；升级快照不再打包浏览器缓存；已删功能（LMArena 等）残留整链摘除\n- 常用 20 句文案清过：报错都带下一步；新增证据回放，点成员消息旁能看工具步、前后截图和账本那一笔\n\n已知问题：\n① 本版已过本地全量回归与逐批独立验收，但还没在你的真机（4K/150%）上装过——真机复验清单已备好，装上后逐项验；\n② 安装包未签名，SmartScreen 提示与旧版一样；\n③ 本地访问令牌（api-token）口径未定，本版未动。",
+ "notes": "AI调度台 3.0.1 热修：修 3.0.0 装好打不开的问题。\n\n3.0.0 的安装包漏打了一个主进程文件，装好一打开就弹 JavaScript 错误、进不去。3.0.1 已补齐，并给打包流程加了三道闸：打包前逐项验文件在不在、包内引用逐条验通、打好的成品先真启动一次冒烟，任一不过不许发版。\n另外修了应用列表显示名还写着「AI调度台 1.7」的老残留，3.0.1 起显示纯「AI调度台」。\n\n注意：3.0.0 本身打不开、没法自己更新到 3.0.1，请从发布页下载 3.0.1 安装包覆盖安装（数据都在本机数据目录，不受影响）。\n\n3.0 本体内容（26 条改单修完 25 条）见 v3.0.0 发布说明。",
  "product": "ai-dispatch-desk",
  "published_at": "2026-12-20",
  "revision": 1,
  "shell_package": {
-  "name": "AIddt-Win-3.0.0.exe",
-  "sha256": "8699efae0940c83c4ce486f0b49fa7674dc11660174f14ff0acb3d21199d4824",
-  "sha512": "L5OGn7ERd7VwSvwbt7A8ObmnmhMar/H9HjqBPWFhSE9cuvV1M0dYlI3t1RysHHNLHUwAAuLzLaNRwiKUEsGZNQ==",
-  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.0.0/AIddt-Win-3.0.0.exe"
+  "name": "AIddt-Win-3.0.1.exe",
+  "sha256": "bde354aae490abed3ff14fc0c3b5ec1de9e20407e6950f42d7b4bd3d82387c04",
+  "sha512": "lrJ963mkfn2wEgKigI5g3fTyowfT+ZU4dMXag9T5dj8Z3Oen55kplhk/2WW/1qkRjZCe4CfQxObbS+AoKgNWSg==",
+  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.0.1/AIddt-Win-3.0.1.exe"
  },
- "version": "3.0.0"
+ "version": "3.0.1"
 }
