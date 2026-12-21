@@ -1,14 +1,14 @@
 {
  "files": [],
- "notes": "AI调度台 3.1.0：3.1 改单 36 条全部修完。\n\n主要三件：通用聊天补全套功能（派单/并行/接力/@点名/汇总全有，新增管理员＋分工模式）；内嵌成员私聊打通（3.0.1 里 ChatGPT 内嵌检测显示已连接、私聊却报 E-CHAT-105 没凭证，这版补上了内嵌路）；成员干活留带签名的回执、独立验收器把关，成员不能给自己验收。\n\n另修一批：快照不再无限涨、断网断后端界面如实提示、收件箱可删、并行汇总与逐人通知补齐、输错 Key 当场给人话原因、自定义订阅卡接通真抓取（空壳清零）、原生白框弹窗全站换台子自家深色框、界面删 61 句废话，以及工位区底色/顶栏当前态/滚动屏/事务页/群聊限宽等走查修补。\n\n如实说明：12 项待真机逐项复验才算实锤；滚动屏偶发冻结根子未定位（维持未证明）；安装包未签名。从 3.0.1 可直接检查更新升级，数据在本机目录不受影响。3.1 本体逐条内容见 v3.1.0 发布说明。",
+ "notes": "AI调度台 V25（3.2.0）：V25 改单 5 条全部落地。\n\n主要五件：工位区放大（工位变舞台、约占页宽 37%，点卡原地展开切型号/思考强度/上下文，下区看接入路径/绩效/管理员，左栏旧成员卡取消，末尾空工位接入新成员）；版本号改叫 V 字头（第 25 个正式版，软件内显示同步，内部号 3.2.0 保更新比较）；派单依赖看得见（任务条/汇总卡/详情标清在等谁、卡谁，换人与依赖解除有标注）；成员额度用完自动接力（带上下文转备选成员续跑，聊天只留一行，全员耗尽停下如实说）；文案收尾（帮助说明书讲解整组删、表单旁注只留选项后果）。\n\n如实说明：工位「思考中」姿态未落地（后端无真实推理信号，界面不装样子、计数如实为 0）；一批真机项随本版交真机逐项复验才算实锤；安装包未签名。从 3.1.0 可直接检查更新升级，数据在本机目录不受影响。",
  "product": "ai-dispatch-desk",
  "published_at": "2026-12-21",
  "revision": 1,
  "shell_package": {
-  "name": "AIddt-Win-3.1.0.exe",
-  "sha256": "357d2a97a6b30a740acaf29a76c481061094df813f02404d3e1a7188f830c036",
-  "sha512": "LNJ8tepm+BCWJ9ftUusbHKNp4d+8GVj33J20qRzxY6EIFcb9OIRcputKxcqw6+DCK8KJxXsvjiRcnQQhgHwX7g==",
-  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.1.0/AIddt-Win-3.1.0.exe"
+  "name": "AIddt-Win-3.2.0.exe",
+  "sha256": "4902ea9135daf6aecd725f24cb1703abea6f1a8725b1b18cf4e7db95bbe3b70a",
+  "sha512": "ci0M3jqxS+mtXa1DE886aqw/3LXbFJA6JkcYybFMicLY6/6GUxvnr2q8lCF7waqfeta/Aqs3zl9S1asEkoyFTg==",
+  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.2.0/AIddt-Win-3.2.0.exe"
  },
- "version": "3.1.0"
+ "version": "3.2.0"
 }
