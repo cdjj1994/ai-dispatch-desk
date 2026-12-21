@@ -1,14 +1,14 @@
 {
  "files": [],
- "notes": "AI调度台 3.0.1 热修：修 3.0.0 装好打不开的问题。\n\n3.0.0 的安装包漏打了一个主进程文件，装好一打开就弹 JavaScript 错误、进不去。3.0.1 已补齐，并给打包流程加了三道闸：打包前逐项验文件在不在、包内引用逐条验通、打好的成品先真启动一次冒烟，任一不过不许发版。\n另外修了应用列表显示名还写着「AI调度台 1.7」的老残留，3.0.1 起显示纯「AI调度台」。\n\n注意：3.0.0 本身打不开、没法自己更新到 3.0.1，请从发布页下载 3.0.1 安装包覆盖安装（数据都在本机数据目录，不受影响）。\n\n3.0 本体内容（26 条改单修完 25 条）见 v3.0.0 发布说明。",
+ "notes": "AI调度台 3.1.0：3.1 改单 36 条全部修完。\n\n主要三件：通用聊天补全套功能（派单/并行/接力/@点名/汇总全有，新增管理员＋分工模式）；内嵌成员私聊打通（3.0.1 里 ChatGPT 内嵌检测显示已连接、私聊却报 E-CHAT-105 没凭证，这版补上了内嵌路）；成员干活留带签名的回执、独立验收器把关，成员不能给自己验收。\n\n另修一批：快照不再无限涨、断网断后端界面如实提示、收件箱可删、并行汇总与逐人通知补齐、输错 Key 当场给人话原因、自定义订阅卡接通真抓取（空壳清零）、原生白框弹窗全站换台子自家深色框、界面删 61 句废话，以及工位区底色/顶栏当前态/滚动屏/事务页/群聊限宽等走查修补。\n\n如实说明：12 项待真机逐项复验才算实锤；滚动屏偶发冻结根子未定位（维持未证明）；安装包未签名。从 3.0.1 可直接检查更新升级，数据在本机目录不受影响。3.1 本体逐条内容见 v3.1.0 发布说明。",
  "product": "ai-dispatch-desk",
- "published_at": "2026-12-20",
+ "published_at": "2026-12-21",
  "revision": 1,
  "shell_package": {
-  "name": "AIddt-Win-3.0.1.exe",
-  "sha256": "bde354aae490abed3ff14fc0c3b5ec1de9e20407e6950f42d7b4bd3d82387c04",
-  "sha512": "lrJ963mkfn2wEgKigI5g3fTyowfT+ZU4dMXag9T5dj8Z3Oen55kplhk/2WW/1qkRjZCe4CfQxObbS+AoKgNWSg==",
-  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.0.1/AIddt-Win-3.0.1.exe"
+  "name": "AIddt-Win-3.1.0.exe",
+  "sha256": "357d2a97a6b30a740acaf29a76c481061094df813f02404d3e1a7188f830c036",
+  "sha512": "LNJ8tepm+BCWJ9ftUusbHKNp4d+8GVj33J20qRzxY6EIFcb9OIRcputKxcqw6+DCK8KJxXsvjiRcnQQhgHwX7g==",
+  "url": "https://github.com/cdjj1994/ai-dispatch-desk/releases/download/v3.1.0/AIddt-Win-3.1.0.exe"
  },
- "version": "3.0.1"
+ "version": "3.1.0"
 }
